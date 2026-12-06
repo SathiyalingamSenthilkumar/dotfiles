@@ -92,9 +92,9 @@ local plugins = {
   -- Autopairs (To automatically open and close brackets)
   { 'windwp/nvim-autopairs' },
 
-  -- Markdown rendering
-  { 'OXY2DEV/markview.nvim',
-    lazy = false,
+  -- Markdown preview in the browser
+  { 'brianhuster/live-preview.nvim',
+    dependencies = { 'nvim-telescope/telescope.nvim' },
   },
 
   -- Indend line

@@ -48,6 +48,7 @@ local plugins = {
   { 'kdheepak/lazygit.nvim',
     dependencies = { 'nvim-lua/plenary.nvim' }
   },
+  { 'esmuellert/codediff.nvim' },
 
   -- Navigation
   { 'smoka7/hop.nvim' },
